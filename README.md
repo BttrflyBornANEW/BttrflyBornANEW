@@ -1,7 +1,5 @@
 `˖ ₊⊹ ࣪ Repress yourself. ˚₊ ⋆ ˚`
 
-I swear I will get to this.. wip
-
 ──────────────────── ୨୧ ────────────────────
 
 Cereal . any pronouns . unlabeled/aroace

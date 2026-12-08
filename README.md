@@ -1,9 +1,4 @@
-`˖ ₊⊹ ࣪ Repress yourself. ˚₊ ⋆ ˚`
+<img width="900" height="646" alt="image" src="https://github.com/user-attachments/assets/98909f24-0e2c-47b7-91c2-43ec41fbb176" />
 
-──────────────────── ୨୧ ────────────────────
-
-Cereal . any pronouns . unlabeled/aroace
-
-c+h always encouraged . usually offtab so w2i!
-
-more on strawpage linked in main acc, sign ata too :3 !!
+hi. I dont know how to code so just have this,,
+do check out on my main git! This is just a simple introduction if you dont wanna read alot !!

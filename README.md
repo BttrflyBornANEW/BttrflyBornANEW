@@ -4,4 +4,6 @@ hi. I dont know how to code so just have this,, simple stuff and yeah.
 
 selective int and it takes some time for me to grow talkative, im usually the last to approach someone/a group so you just see me nearby(which just means i wanna join in but im scared) ok goodbye thank you for checking here
 
+unlessss i know u
+
 (do go to my main for more :3 !!)
